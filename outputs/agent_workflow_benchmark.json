@@ -1,0 +1,188 @@
+{
+  "total_cases": 20,
+  "passed_cases": 20,
+  "workflow_success_rate_percent": 100.0,
+  "mean_case_dice": 0.5611,
+  "details": [
+    {
+      "case": "NL_01_default_cbam",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.972,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "NL_02_unet_baseline",
+      "passed": true,
+      "status": "completed",
+      "model_id": "unet_v1",
+      "dice": 0.3313,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "NL_03_otsu_traditional",
+      "passed": true,
+      "status": "completed",
+      "model_id": "color_otsu_baseline",
+      "dice": 0.3345,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "NL_04_medsam_adapter",
+      "passed": true,
+      "status": "completed",
+      "model_id": "medsam_adapter",
+      "dice": 0.0,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "NL_05_skip_contrast",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.449,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "NL_06_multi_lesion",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.9716,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "NL_07_skip_report",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.5077,
+      "steps_count": 6,
+      "error": null
+    },
+    {
+      "case": "NL_08_english_prompt",
+      "passed": true,
+      "status": "completed",
+      "model_id": "unet_v1",
+      "dice": 0.0,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "NL_09_high_threshold_self_correct",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.9358,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "NL_10_low_threshold_self_correct",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.4586,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "FORM_11_basic",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.972,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "FORM_12_cbam_denoise",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.5214,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "FORM_13_no_gt",
+      "passed": true,
+      "status": "completed",
+      "model_id": "unet_v1",
+      "dice": null,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "HITL_14_two_stage_confirm",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.5542,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "HITL_15_override_on_confirm",
+      "passed": true,
+      "status": "completed",
+      "model_id": "unet_v1",
+      "dice": 0.4364,
+      "steps_count": 7,
+      "error": null
+    },
+    {
+      "case": "ERR_16_missing_file",
+      "passed": true,
+      "status": "failed",
+      "model_id": "cbam_unet_v2",
+      "dice": null,
+      "steps_count": 2,
+      "error": "File not found: C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\med_seg_agent\\data\\demo_samples\\not_exist.png"
+    },
+    {
+      "case": "ERR_17_blank_image",
+      "passed": true,
+      "status": "failed",
+      "model_id": "cbam_unet_v2",
+      "dice": null,
+      "steps_count": 2,
+      "error": "Abnormal uniform/blank image detected (mean=0.00, std=0.00)."
+    },
+    {
+      "case": "ERR_18_corrupted_png",
+      "passed": true,
+      "status": "failed",
+      "model_id": "cbam_unet_v2",
+      "dice": null,
+      "steps_count": 2,
+      "error": "Corrupted or unreadable image file: cannot identify image file 'C:\\\\Users\\\\Administrator\\\\.gemini\\\\antigravity\\\\scratch\\\\med_seg_agent\\\\data\\\\demo_samples\\\\abnormal_corrupted.png'"
+    },
+    {
+      "case": "ERR_19_wrong_extension",
+      "passed": true,
+      "status": "failed",
+      "model_id": "cbam_unet_v2",
+      "dice": null,
+      "steps_count": 2,
+      "error": "Unsupported file extension '.txt'. Allowed: ['.bmp', '.jpeg', '.jpg', '.png', '.tif', '.tiff']"
+    },
+    {
+      "case": "ERR_20_empty_instruction_valid_img",
+      "passed": true,
+      "status": "completed",
+      "model_id": "cbam_unet_v2",
+      "dice": 0.972,
+      "steps_count": 7,
+      "error": null
+    }
+  ]
+}

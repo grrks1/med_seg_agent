@@ -1,0 +1,12 @@
+{
+  "mean_dice": 0.8125,
+  "mean_iou": 0.7278,
+  "mean_precision": 0.8732,
+  "mean_recall": 0.818,
+  "mean_hd95": 32.6885,
+  "num_test_samples": 150,
+  "avg_time_ms": 98.13,
+  "model_id": "cbam_unet_v2",
+  "enhance_contrast": false,
+  "keep_largest": true
+}

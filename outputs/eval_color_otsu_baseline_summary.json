@@ -1,0 +1,12 @@
+{
+  "mean_dice": 0.1943,
+  "mean_iou": 0.1333,
+  "mean_precision": 0.2655,
+  "mean_recall": 0.1979,
+  "mean_hd95": 110.2026,
+  "num_test_samples": 150,
+  "avg_time_ms": 35.12,
+  "model_id": "color_otsu_baseline",
+  "enhance_contrast": false,
+  "keep_largest": true
+}

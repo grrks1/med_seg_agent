@@ -1,0 +1,12 @@
+{
+  "mean_dice": 0.7361,
+  "mean_iou": 0.647,
+  "mean_precision": 0.8131,
+  "mean_recall": 0.7493,
+  "mean_hd95": 36.0252,
+  "num_test_samples": 150,
+  "avg_time_ms": 95.05,
+  "model_id": "unet_v1",
+  "enhance_contrast": false,
+  "keep_largest": true
+}
